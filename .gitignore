@@ -1,0 +1,14 @@
+# Large local archives / logs
+codebase/past_llm_history/
+
+# Large file types
+*.zip
+*.html
+*.json
+
+# Ignore large documentation dumps
+docs/fsae/race-map-generator/code_dump.md
+docs/education/oulu_courses/code_dump.md
+
+# Ignore any large dumps
+*code_dump.md

@@ -1,0 +1,2 @@
+Conversation Track: /Users/darisdzakwanhoesien/.lmstudio/conversations/1769625046138.conversation.json
+Current Position: /Users/darisdzakwanhoesien/Documents/project_documentation/codebase/tools/json_schema/README.md

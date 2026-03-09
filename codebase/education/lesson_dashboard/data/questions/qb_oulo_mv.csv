@@ -1,0 +1,3 @@
+course_id,lesson_id,question,text,answer
+mv,l1,1,"What is machine vision?",correct_answer_here
+mv,l1,2,"Why use OpenCV?",...
